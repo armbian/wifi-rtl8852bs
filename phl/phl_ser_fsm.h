@@ -15,6 +15,9 @@
 #ifndef __PHL_SER_FSM_H__
 #define __PHL_SER_FSM_H__
 
+struct fsm_root;
+struct fsm_main;
+
 struct fsm_main *phl_ser_new_fsm(struct fsm_root *root,
 	struct phl_info_t *phl_info);
 void phl_ser_destory_fsm(struct fsm_main *fsm);
